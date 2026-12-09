@@ -1,0 +1,8 @@
+// SPDX-License-Identifier: AGPL-3.0-only
+#pragma once
+
+#include <QString>
+
+QString obter_caminho_persistente();
+void definir_caminho_persistente_override(const QString &caminho);
+void limpar_caminho_persistente_override();

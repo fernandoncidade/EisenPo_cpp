@@ -1,0 +1,26 @@
+OPEN-SOURCE CORRESPONDING SOURCE OFFER & DUAL-LICENSING SUMMARY
+Product package: EisenPo (Task, Study, and Focus Organizer);
+Official Repository (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Official Paid Release): https://apps.microsoft.com/detail/9MW96RN044TT;
+Version: 2026.12.1.0.
+
+1. EISENPO SOURCE CODE (GNU AGPLv3 / SPDX: AGPL-3.0-only):
+All EisenPo source code (main application + native Pomodoro, Feynman, Agenda, and Gantt & 4D BIM modules + tests/ suite) is publicly available in the official GitHub repository exclusively under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only), included verbatim at LICENSES/GNU AFFERO GENERAL PUBLIC LICENSE Version3.txt.
+
+2. THIRD-PARTY LGPL COMPONENTS (QT 6.12.0 & FFMPEG-n9.0.1):
+Distributed Windows binary packages include runtime libraries covered by the GNU Lesser General Public License (LGPL), notably Qt 6.12.0 shared libraries (LGPLv3 — Core, Gui, Widgets, Multimedia, and Sql; Qt Network is disabled by default and only linked with -DEISENPO_ENABLE_GANTT_HTTP_API=ON) and FFmpeg-n9.0.1 shared libraries (LGPLv2.1 or later — see LICENSES/FFmpeg_LGPL_BUILD_CONFIGURATION.txt), alongside permissive components documented in THIRD_PARTY_COMPONENT_NOTICES.txt.
+
+For LGPL-covered binaries actually shipped with a binary package, the distributor provides corresponding complete source code, build configuration, and any distributor modifications as required under applicable LGPLv3 / LGPLv2.1 terms.
+
+Request and support channel:
+- Email: linceu_lighthouse@outlook.com;
+- Repository / Issues: https://github.com/fernandoncidade/EisenPo_cpp.
+Please specify product name (EisenPo), version, distribution package (Microsoft Store 9MW96RN044TT MSIX or MSVC/MinGW installer), and requested library filenames.
+
+3. LGPL LIBRARY REPLACEMENT AND RELINKING (INCLUDING MSIX PACKAGES):
+Packaged builds deploy Qt 6.12.0 and FFmpeg-n9.0.1 as separate dynamic DLLs configured via qt.conf. The Official EULA supersedes the Microsoft Store Standard Application License Terms (SALT) pursuant to Section 4.i of the Microsoft Store App Developer Agreement (ADA), and nothing in the Official EULA or CLC restricts recipients' rights under the LGPL to replace or relink compatible LGPL libraries, or to reverse engineer strictly to debug modifications to those LGPL libraries.
+
+Practical relinking procedure for integrity-enforced MSIX packages (uap10:PackageIntegrity Enforcement="on"):
+Because Windows prevents in-place modification of files inside a signed Store MSIX container, recipients may freely exercise their LGPL library replacement and relinking rights without any contractual restriction through either method:
+a) Unpack or copy the application binaries into an ordinary local directory outside the signed MSIX container (or build from the public AGPL-3.0-only repository), and directly replace compatible Qt/FFmpeg DLLs in the application folder (e.g., Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll, Qt6Multimedia.dll, Qt6Sql.dll, avcodec-63.dll, avformat-63.dll, avutil-61.dll, swresample-7.dll, swscale-10.dll, and plugins/);
+b) Or rebuild and relink EisenPo directly from the public source repository against modified Qt 6.12.0 or FFmpeg libraries using the presets in CMakePresets.json.

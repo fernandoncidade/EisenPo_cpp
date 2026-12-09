@@ -1,0 +1,33 @@
+Privacy Policy — EisenPo
+Last updated: December 1, 2026;
+Version: 2026.12.1.0.
+
+This Policy transparently explains how EisenPo handles local user data. EisenPo and all of its natively integrated modules (Eisenhower Matrix, Pomodoro, Feynman, Agenda, and Gantt & 4D BIM) are engineered under Privacy by Default to operate 100% locally and offline, with zero telemetry and zero communication with remote servers.
+
+INDEPENDENCE FROM MICROSOFT PRIVACY STATEMENT & STORE ANALYTICS (ADA SECTION 9.b):
+Microsoft does NOT provide a default privacy policy for EisenPo, and this application is NOT covered by the Microsoft Privacy Statement (https://www.microsoft.com/en-us/privacy/privacystatement). Data collected separately by Microsoft through the Microsoft Store (downloads, purchases, updates, reviews) or optional Windows diagnostics is governed strictly by Microsoft's own privacy statement.
+Store Error Reporting Data & App Analytics Disclosure (Microsoft Store ADA Section 9.b): When optional Windows or Microsoft Store diagnostics remain enabled on your device, Microsoft may provide the developer with aggregated or anonymized crash reports and stability telemetry (Error Reporting Data and App Analytics) via Microsoft Partner Center, used strictly to diagnose and fix defects. EisenPo itself transmits zero data over the network. All local processing inside EisenPo is governed solely by this developer Privacy Policy (Fernando Nillsson Cidade).
+
+1. Core Principles & Zero Remote Data Collection:
+- 100% local and offline execution: no task record, study note, activity, grade, or schedule record ever leaves your computer.
+- Zero telemetry, zero user accounts, zero ads, and zero background HTTP/HTTPS traffic. The optional HTTP API under source/modules/gantt/Gantt/api/ is excluded from default builds (EISENPO_ENABLE_GANTT_HTTP_API=OFF), and default binaries neither link Qt6::Network nor open listening or network sockets.
+- Does NOT remotely collect personally identifiable information (PII), sensitive personal data, or data from children or adolescents (Microsoft Store Policies 10.5.5-10.5.8).
+
+2. Data Processed and Stored Locally by the User:
+- All tasks (tarefas.json), local terms acceptance record (eula_acceptance.json), UI settings (layout.json, language.json, fonts), Feynman labels (feynman_rotulos_config.json), Agenda SQLite database (listas.db and agendas/*.json), Gantt SQLite database (eisenpo_gantt.db), and diagnostic logs (logs/file_eisenpo_*.log) stay strictly on disk inside %LOCALAPPDATA%\EisenPo on the user's device.
+- User-Driven Import/Export & File Linking: .json, .csv, .xlsx, .pdf, and .ics files are read and written solely at user-selected locations via standard Windows dialogs, and linked study or task files open exclusively upon explicit user click.
+
+3. Legal Basis & Declared Manifest Capability (LGPD / GDPR / Microsoft Store):
+- All processing happens strictly on-device to execute features requested by the user (Art. 7, V & IX of Brazilian Law No. 13.709/2018 — LGPD; performance/legitimate interest under GDPR).
+- In the official Store MSIX manifest, only the restricted capability <rescap:Capability Name="runFullTrust" /> is declared (required for native Win32 C++ / Qt 6.12.0 desktop execution and standard Windows file dialogs), with no camera, microphone, location/GPS, or contacts access.
+
+4. User Control & Clean Uninstallation (Policy 10.2.7):
+- Users hold full control to inspect, export, copy, back up, or permanently delete files in %LOCALAPPDATA%\EisenPo at any time.
+- Clean removal is available anytime via Windows Settings -> Apps -> Installed Apps (or Start Menu -> Uninstall), leaving zero background services or residual kernel drivers behind.
+
+5. Privacy & Support Contact (Individual Developer):
+Fernando Nillsson Cidade;
+Email: linceu_lighthouse@outlook.com;
+Official Repository / Website (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Official Paid Release): https://apps.microsoft.com/detail/9MW96RN044TT.
+Notice: Microsoft provides no customer support or privacy coverage for this application.

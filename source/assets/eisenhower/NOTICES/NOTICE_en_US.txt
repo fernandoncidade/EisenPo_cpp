@@ -1,0 +1,34 @@
+THIRD-PARTY NOTICES AND ATTRIBUTIONS — EisenPo
+Version 2026.12.1.0, December 1, 2026.
+
+This document summarizes EisenPo's dual-licensing model and third-party components shipped in Windows packages (MSVC 14.52 x64 and MinGW-w64 15.1.0 x64). Complete license texts are shipped under source/assets/LICENSES/.
+
+1. EISENPO (DUAL-LICENSING & DOCUMENTATION RESERVATION):
+   Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+   - Public source code on GitHub (https://github.com/fernandoncidade/EisenPo_cpp): licensed solely under GNU Affero General Public License v3 (GNU AGPLv3, SPDX AGPL-3.0-only — verbatim text in LICENSES/GNU AFFERO GENERAL PUBLIC LICENSE Version3.txt).
+   - Technical documentation, visual identity, and official institutional assets under source/assets/eisenhower/: prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved (preserving irrevocability of prior commits under GNU AGPLv3 Section 2 and distinctive sign protection under Section 7(e) / LPI Art. 195). Independent community builds must compile with -DEISENPO_COMMUNITY_BUILD=ON using neutral community notices.
+   - Official PAID commercial package on Microsoft Store (https://apps.microsoft.com/detail/9MW96RN044TT): governed by the author's Official EULA (which expressly supersedes Microsoft SALT under ADA Section 4.i), with a 12-month technical validity term (Brazilian Law No. 9.609/1998, Arts. 7-8).
+   - Auxiliary Scope & CREA/CAU: Auxiliary computational tool for personal productivity, study, task management, and schedule planning (CPM/4D BIM outputs do not replace a licensed engineer or architect with ART/CREA or RRT/CAU), fully preserving the consumer's domicile venue (CDC Art. 101, I) and non-waivable statutory consumer rights in Brazil (CDC) and the European Union (Directives 2019/770, 2011/83/EU, and 2024/2853 Art. 15).
+
+2. QT APPLICATION FRAMEWORK (6.12.0):
+   Modules linked in default builds: Qt Core, Gui, Widgets, Multimedia, Sql (+ LinguistTools during translation compilation), deployed dynamically via qt.conf. Optional Qt Network is excluded by default and only linked when explicitly built with -DEISENPO_ENABLE_GANTT_HTTP_API=ON.
+   License: GNU Lesser General Public License v3 (LGPLv3).
+   References: https://www.qt.io/licensing | LICENSES/GNU LESSER GENERAL PUBLIC LICENSE Version 3.txt.
+
+3. FFMPEG (n9.0.1 — Qt 6.12.0 Multimedia / Pomodoro Audio):
+   Observed runtime libraries: avcodec-63.dll, avformat-63.dll, avutil-61.dll, swresample-7.dll, swscale-10.dll, and plugins/multimedia/ffmpegmediaplugin.dll.
+   License: LGPL version 2.1 or later (shared build with no --enable-gpl and no --enable-nonfree).
+   Complete build details: LICENSES/FFmpeg_LGPL_BUILD_CONFIGURATION.txt and LICENSES/GNU LESSER GENERAL PUBLIC LICENSE Version 2.1.txt.
+
+4. SQLITE (Agenda listas.db & Gantt eisenpo_gantt.db):
+   Used via Qt SQL driver (qsqlite.dll) for local relational persistence.
+   License: Public Domain Dedication / SQLite Blessing (LICENSES/SQLite Blessing.txt | https://www.sqlite.org/copyright.html).
+
+5. COMPILER RUNTIMES (ISOLATED BY VARIANT):
+   - MinGW-w64 variant (GCC 15.1.0): libgcc_s_seh-1.dll, libstdc++-6.dll, libwinpthread-1.dll under GNU GPLv3 + GCC Runtime Library Exception 3.1 + MinGW-w64 Runtime (LICENSES/GNU GENERAL PUBLIC LICENSE Version 3.txt, LICENSES/GCC Runtime Library Exception 3.1.txt, and LICENSES/MinGW-w64 Runtime License.txt).
+   - MSVC variant (14.52.37025 / v145 / Windows SDK 10.0.28000.0): strict app-local deployment of msvcp140*.dll and vcruntime140*.dll under Microsoft Redistributable Terms (LICENSES/Microsoft Redistributable Runtime Notice.txt), intentionally omitting vc_redist.x64.exe from installers.
+
+6. LGPL RIGHTS (MSIX), PRIVACY & LOCAL DATA:
+   - Nothing in the Official EULA or CLC restricts recipients' rights to replace/relink compatible LGPL libraries (including unpacking MSIX contents outside integrity-enforced containers or rebuilding from AGPL-3.0-only source code) or reverse engineer strictly to debug modifications to those LGPL libraries (see LICENSES/OPEN_SOURCE_SOURCE_OFFER_en_US.txt).
+   - All tasks (tarefas.json), terms acceptance record (eula_acceptance.json), UI settings (layout.json, language.json, fonts), Feynman labels (feynman_rotulos_config.json), Agenda SQLite database (listas.db and agendas/*.json), Gantt SQLite database (eisenpo_gantt.db), and logs (logs/file_eisenpo_*.log) remain exclusively inside %LOCALAPPDATA%\EisenPo on the user's device.
+   - Contact / Support (no Microsoft support): linceu_lighthouse@outlook.com | https://github.com/fernandoncidade/EisenPo_cpp.

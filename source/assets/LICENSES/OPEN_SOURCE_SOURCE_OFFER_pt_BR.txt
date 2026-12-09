@@ -1,0 +1,26 @@
+OFERTA DE CÓDIGO-FONTE CORRESPONDENTE DE CÓDIGO ABERTO E RESUMO DE DUPLO LICENCIAMENTO
+Pacote do produto: EisenPo (Organizador de Tarefas, Estudos e Foco);
+Repositório oficial (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Edição Oficial Paga): https://apps.microsoft.com/detail/9MW96RN044TT;
+Versão: 2026.12.1.0.
+
+1. CÓDIGO-FONTE DO EISENPO (GNU AGPLv3 / SPDX: AGPL-3.0-only):
+Todo o código-fonte do EisenPo (aplicativo principal + módulos nativos Pomodoro, Feynman, Agenda e Gantt & BIM 4D + suíte tests/) está publicamente disponível no repositório oficial do GitHub exclusivamente sob a GNU Affero General Public License v3 (GNU AGPLv3, identificador SPDX AGPL-3.0-only), constante em cópia integral verbatim em LICENSES/GNU AFFERO GENERAL PUBLIC LICENSE Version3.txt.
+
+2. COMPONENTES LGPL DE TERCEIROS (QT 6.12.0 E FFMPEG-n9.0.1):
+Os pacotes binários Windows distribuídos incluem bibliotecas de runtime cobertas pela GNU Lesser General Public License (LGPL), notadamente bibliotecas dinâmicas do Qt 6.12.0 (LGPLv3 — módulos Core, Gui, Widgets, Multimedia e Sql; o módulo Qt Network é desabilitado por padrão e vinculado apenas mediante -DEISENPO_ENABLE_GANTT_HTTP_API=ON) e bibliotecas compartilhadas do FFmpeg-n9.0.1 (LGPLv2.1 ou posterior — vide LICENSES/FFmpeg_LGPL_BUILD_CONFIGURATION.txt), além de componentes permissivos documentados em THIRD_PARTY_COMPONENT_NOTICES.txt.
+
+Para os binários cobertos pela LGPL efetivamente distribuídos com um pacote binário, o distribuidor disponibiliza o código-fonte correspondente completo, a configuração de build e eventuais alterações, nos exatos termos da LGPLv3 / LGPLv2.1 aplicável.
+
+Canal de solicitação e suporte:
+- E-mail: linceu_lighthouse@outlook.com;
+- Repositório / Issues: https://github.com/fernandoncidade/EisenPo_cpp.
+Informe nome do produto (EisenPo), versão, pacote de distribuição (Microsoft Store 9MW96RN044TT MSIX ou instalador MSVC/MinGW) e os nomes dos arquivos das bibliotecas solicitadas.
+
+3. SUBSTITUIÇÃO E RELINK DE BIBLIOTECAS LGPL (INCLUINDO PACOTES MSIX):
+As compilações empacotadas implantam bibliotecas Qt 6.12.0 e FFmpeg-n9.0.1 como DLLs dinâmicas separadas configuradas via qt.conf. O EULA Oficial substitui os Termos de Licença Padrão para Aplicativos da Microsoft Store (SALT) nos termos da Seção 4.i do Microsoft Store App Developer Agreement (ADA), e nada no EULA Oficial ou no CLC restringe os direitos dos destinatários garantidos pela LGPL de substituir ou relinkar bibliotecas LGPL compatíveis, tampouco a engenharia reversa na estrita medida necessária para depurar modificações nessas bibliotecas LGPL.
+
+Procedimento prático de relinkagem para pacotes MSIX com integridade imposta (uap10:PackageIntegrity Enforcement="on"):
+Como o Windows impede modificações diretas dentro de um contêiner MSIX assinado instalado pela Loja, os destinatários podem exercer livremente seus direitos de substituição e revinculação de bibliotecas LGPL sem qualquer restrição contratual por qualquer um destes métodos:
+a) Desempacotar ou copiar os binários do aplicativo para um diretório local comum fora do contêiner MSIX assinado (ou compilar a partir do repositório público AGPL-3.0-only), e substituir diretamente bibliotecas compatíveis do Qt/FFmpeg na pasta do aplicativo (ex.: Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll, Qt6Multimedia.dll, Qt6Sql.dll, avcodec-63.dll, avformat-63.dll, avutil-61.dll, swresample-7.dll, swscale-10.dll e plugins/);
+b) Ou recompilar e revincular o EisenPo diretamente a partir do repositório de código-fonte público contra bibliotecas Qt 6.12.0 ou FFmpeg modificadas por meio dos presets em CMakePresets.json.

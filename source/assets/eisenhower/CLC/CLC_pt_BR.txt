@@ -1,0 +1,34 @@
+ESCLARECIMENTO DE LICENCIAMENTO COMERCIAL (CLC) E RESUMO DE DUPLO LICENCIAMENTO — EisenPo
+Versão: 2026.12.1.0;
+Data: 1 de dezembro de 2026.
+
+Autor e Desenvolvedor: Fernando Nillsson Cidade (Desenvolvedor Individual / Pessoa Física);
+E-mail de Suporte e Contato: linceu_lighthouse@outlook.com;
+Repositório Oficial (GNU AGPLv3 / SPDX: AGPL-3.0-only): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Edição Oficial Paga): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Nota de Clareza Terminológica: Este documento ("Esclarecimento de Licenciamento Comercial") possui caráter exclusivamente informativo e explicativo da arquitetura de duplo licenciamento, não substituindo o EULA Oficial nem constituindo contrato autônomo de limitação de responsabilidade civil.
+
+--------------------------------------------------------------------------------
+
+1. CÓDIGO-FONTE ABERTO E TRANSPARÊNCIA (GNU AGPLv3 / AGPL-3.0-only):
+O código-fonte público do EisenPo e de seus módulos integrados nativamente (Matriz de Eisenhower, Pomodoro, Feynman, Agenda e Gantt & BIM 4D) é disponibilizado no GitHub exclusivamente sob a licença GNU Affero General Public License v3 (GNU AGPLv3, identificador SPDX AGPL-3.0-only). Qualquer indivíduo ou organização pode inspecionar, compilar, modificar, estender e distribuir compilações próprias em estrita conformidade com a GNU AGPLv3 (e atribuições Qt 6.12.0 LGPLv3 / FFmpeg-n9.0.1 LGPLv2.1+ / SQLite).
+
+2. RESERVA PROSPECTIVA DE DOCUMENTAÇÃO, IDENTIDADE VISUAL E ATIVOS OFICIAIS:
+Embora commits já publicados no repositório público permaneçam irrevogavelmente sob a GNU AGPLv3 (AGPLv3 Seção 2), a documentação técnica (docs/, MANUAL.md), identidade visual e ativos institucionais oficiais de conformidade em source/assets/eisenhower/ estão prospectivamente reservados sob Copyright (C) 2025-2026 Fernando Nillsson Cidade — Todos os direitos reservados. Forks e compilações comunitárias independentes de terceiros devem remover os ativos institucionais oficiais da Microsoft Store e compilar com -DEISENPO_COMMUNITY_BUILD=ON (avisos neutros comunitários), respeitando a proteção ao sinal distintivo "EisenPo" sob a Seção 7(e) da GNU AGPLv3 e o Art. 195 da Lei brasileira nº 9.279/1996 (LPI).
+
+3. EDIÇÃO COMERCIAL PAGA NA MICROSOFT STORE, SUBSTITUIÇÃO DO SALT E DESINSTALAÇÃO LIMPA:
+O pacote binário oficial pré-compilado e assinado pelo autor é comercializado sob modalidade PAGA na Microsoft Store (https://apps.microsoft.com/detail/9MW96RN044TT) e regido pelo EULA Oficial do autor — o qual substitui expressamente os Termos de Licença Padrão para Aplicativos da Microsoft Store (SALT) nos termos da Seção 4.i do Microsoft Store App Developer Agreement (ADA). O pacote permite desinstalação limpa pelas Configurações do Windows ou Menu Iniciar sem serviços em segundo plano residuais. Terceiros não possuem autorização para revender comercialmente, sublicenciar ou se apropriar indevidamente do pacote binário oficial assinado pelo autor.
+
+4. POLÍTICA DE SUPORTE, PRAZO TÉCNICO E INDEPENDÊNCIA DA MICROSOFT:
+a) A Microsoft NÃO presta suporte técnico nem atendimento ao cliente para o EisenPo, e a Declaração de Privacidade da Microsoft não cobre este aplicativo (aplica-se exclusivamente a Política de Privacidade própria do EisenPo);
+b) A versão 2026.12.1.0 inclui prazo de validade técnica de 12 (doze) meses (Lei brasileira nº 9.609/1998, Arts. 7º e 8º), com assistência complementar do desenvolvedor via linceu_lighthouse@outlook.com e GitHub Issues/Discussions;
+c) Salvo contrato comercial B2B escrito em separado, o atendimento ocorre em regime voluntário de melhores esforços (best-effort), preservando integralmente as garantias legais imperativas aplicáveis ao consumidor.
+
+5. ESCOPO AUXILIAR, GANTT / BIM 4D (CREA / CAU) E SALVAGUARDA CONSUMERISTA:
+O EisenPo destina-se ao uso como ferramenta computacional auxiliar de produtividade pessoal, estudos, gestão de tarefas e planejamento de cronogramas. Cálculos de Caminho Crítico (CPM/DAG), valores de folga, calendários laborais e simulações 4D não substituem conferência independente nem a responsabilidade técnica de engenheiro ou arquiteto habilitado (ART/CREA ou RRT/CAU).
+Em contratos B2B paritários (Código Civil Art. 421-A) aplica-se o EULA Oficial; em relações de consumo prevalecem o foro do domicílio do consumidor (CDC Art. 101, I; Regulamento UE Bruxelas I-bis Arts. 17–19) e todos os direitos legais irrenunciáveis no Brasil (CDC Arts. 14, 18, 24, 25, 26 II, 46, 49, 51) e na União Europeia (Diretivas 2019/770, 2011/83/UE e 2024/2853 Art. 15).
+
+6. LICENCIAMENTO COMERCIAL SOB MEDIDA E RESERVA LGPL:
+Organizações que desejarem contratos comerciais B2B específicos ou licenciamento alternativo fora do copyleft da GNU AGPLv3 devem contatar diretamente o autor em linceu_lighthouse@outlook.com.
+Reserva de código aberto: Nada neste documento ou no EULA Oficial restringe direitos conferidos pela LGPL (substituir ou relinkar DLLs compartilhadas compatíveis de Qt 6.12.0 e FFmpeg-n9.0.1 — inclusive após extração fora de contêineres MSIX protegidos por integridade de pacote — e depurar modificações nessas bibliotecas).

@@ -1,0 +1,32 @@
+Project: EisenPo;
+Module ID: plugin_gantt;
+Version: 2026.12.1.0;
+Date: December 1, 2026;
+Author: Fernando Nillsson Cidade;
+Email: linceu_lighthouse@outlook.com;
+Official Repository (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Official Paid Release): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Description:
+Natively integrated module in EisenPo structured in 4-layer Clean Architecture for schedule planning, hierarchical WBS/EAP tables, interactive Gantt timelines with unified status colors and runtime-retranslatable dynamic tooltips, analytical DAG Critical Path Method (CPM) engine with preventive cycle protection, WorkCalendar and 18-country Holiday Manager (Meeus/Jones/Butcher), Baselines, Ghost Line overlays, and 4D BIM construction-temporal simulation persisted locally in SQLite (eisenpo_gantt.db).
+
+Key features:
+- Analytical DAG Critical Path Method (CPM) engine computing early/late dates and free/total floats across FS, SS, FF, and SF dependencies.
+- 5 persistent layout modes in layout.json, balanced 50%/50% WBS/Gantt splits, and bi-directional column resizing.
+- Discrete Pomodoro-driven physical progress (completed / estimated cycles) and live runtime-retranslatable timeline tooltips.
+- Custom WorkCalendar + 18-country Holiday Manager featuring Meeus/Jones/Butcher movable Easter calculation.
+- 4D BIM temporal simulation mapped to IFC GUID / UniqueId, O(1) Eisenhower Matrix sync, and CSV import/export.
+
+Native Architecture & Data Sovereignty (100% Local-First & Offline):
+- All modules (Eisenhower, Pomodoro, Feynman, Agenda, and Gantt & 4D BIM) are compiled natively into a single Windows x64 executable (C++ / Qt 6.12.0), with zero external plugin DLLs and zero telemetry.
+- Schedules, WBS items, costs, dependencies, baselines, work calendars, 4D links/simulations, and caches remain strictly local inside %LOCALAPPDATA%\EisenPo (eisenpo_gantt.db and layout.json). The optional HTTP API under Gantt/api/ is isolated and excluded by default (-DEISENPO_ENABLE_GANTT_HTTP_API=OFF), guaranteeing 100% offline operation and zero network traffic.
+- Clean uninstallation guaranteed via Windows Settings or the Start Menu without leaving background services running.
+
+Transparent Dual Licensing & Independence from Microsoft:
+- Public Source Code (GitHub): Licensed solely under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only — root LICENSE file). Anyone is free to inspect, modify, compile (MSVC 14.52 or MinGW-w64 15.1.0), and redistribute derivative works under GNU AGPLv3.
+- Prospective Documentation Reservation (Section 3.1 / AGPLv3 Sections 2 & 7(e)): Fully preserving the irrevocability of prior commits under AGPLv3, technical documentation (docs/, MANUAL.md), visual identity, and official institutional assets in source/assets/eisenhower/ are prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved. Independent community builds must compile with -DEISENPO_COMMUNITY_BUILD=ON using neutral community notices.
+- Official Paid Microsoft Store Package: Distributed as a commercial paid edition and governed by the author's Official EULA (superseding SALT under ADA Section 4.i), with a 12-month technical validity term, prohibiting unauthorized commercial resale while preserving LGPL library rights.
+- Microsoft does NOT provide customer support and does NOT cover this software under Microsoft's Privacy Statement. Voluntary best-effort author support is available exclusively via linceu_lighthouse@outlook.com and GitHub Issues.
+
+Auxiliary Scope, CREA/CAU & Statutory Safeguard ("AS IS"):
+This application is intended as an auxiliary tool for schedule planning and 4D BIM study. Critical Path Method (CPM/DAG) calculations, floats, work calendars, and 4D simulations do not replace independent human verification nor the technical responsibility of a legally licensed engineer or architect with issuance of ART (CREA — Brazilian Laws No. 5.194/1966 & 6.496/1977) or RRT (CAU — Brazilian Law No. 12.378/2010). Supplied "AS IS" under the Official EULA, Brazilian Law No. 9.609/1998, and GNU AGPLv3 Sections 15-16, fully preserving the consumer's domicile venue (CDC Art. 101, I) and non-waivable statutory rights in Brazil and the EU (Directives 2019/770, 2011/83/EU, and 2024/2853 Art. 15).

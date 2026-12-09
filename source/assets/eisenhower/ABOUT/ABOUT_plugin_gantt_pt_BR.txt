@@ -1,0 +1,32 @@
+Projeto: EisenPo;
+ID do Módulo: plugin_gantt;
+Versão: 2026.12.1.0;
+Data: 1 de dezembro de 2026;
+Autor: Fernando Nillsson Cidade;
+E-mail: linceu_lighthouse@outlook.com;
+Repositório Oficial (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Edição Oficial Paga): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Descrição:
+Módulo nativamente integrado ao EisenPo estruturado em Clean Architecture (4 camadas) para planejamento de cronogramas, Tabela EAP/WBS hierárquica, Diagrama de Gantt interativo com cores de status unificadas e dicas dinâmicas retraduzíveis em tempo de execução, motor analítico de Caminho Crítico (CPM DAG com proteção preventiva de ciclos), Calendário Laboral (WorkCalendar) e Gestor de Feriados de 18 países (Meeus/Jones/Butcher), Baselines, Linha Fantasma e Simulação Construtivo-Temporal 4D BIM em SQLite local (eisenpo_gantt.db).
+
+Principais funcionalidades:
+- Motor analítico CPM em grafo direcionado acíclico (DAG) calculando datas cedo/tarde e folgas livres/totais (dependências FS, SS, FF, SF).
+- 5 modos de layout persistentes em layout.json, divisão proporcional 50%/50% EAP/Gantt e redimensionamento bidirecional de colunas.
+- Progresso físico discreto vinculado exatamente aos ciclos Pomodoro (pomodoros_completados / pomodoros_estimados) e tooltips bilíngues ao vivo retraduzíveis em tempo de execução.
+- Calendário laboral customizável (WorkCalendar) + gestor de feriados de 18 países com cálculo móvel de Páscoa (Meeus/Jones/Butcher).
+- Simulação temporal 4D BIM vinculada a IFC GUID / UniqueId, cache O(1) com sincronização da Matriz de Eisenhower e importação/exportação CSV.
+
+Arquitetura Nativa e Soberania de Dados (100% Local-First e Offline):
+- Todos os módulos (Eisenhower, Pomodoro, Feynman, Agenda e Gantt & BIM 4D) são compilados nativamente em um único executável Windows x64 (C++ / Qt 6.12.0), sem DLLs de plugins externas e sem envio de telemetria.
+- Cronogramas, EAP/WBS, custos, dependências, baselines, calendários laborais, vínculos/simulações 4D e caches permanecem estritamente locais em %LOCALAPPDATA%\EisenPo (eisenpo_gantt.db e layout.json). A API HTTP opcional em Gantt/api/ permanece isolada e excluída por padrão (-DEISENPO_ENABLE_GANTT_HTTP_API=OFF), garantindo operação 100% offline e zero tráfego de rede.
+- Desinstalação limpa garantida pelas Configurações do Windows ou Menu Iniciar, sem deixar serviços residentes em segundo plano.
+
+Duplo Licenciamento Transparente e Independência da Microsoft:
+- Código-Fonte Público (GitHub): Licenciado exclusivamente sob GNU Affero General Public License v3 (GNU AGPLv3, identificador SPDX AGPL-3.0-only — arquivo LICENSE na raiz). Qualquer pessoa ou organização pode inspecionar, modificar, compilar (MSVC 14.52 ou MinGW-w64 15.1.0) e redistribuir obras derivadas nos termos da GNU AGPLv3.
+- Reserva Documental Prospectiva (Seção 3.1 / AGPLv3 Seções 2 e 7(e)): Preservada integralmente a irrevogabilidade dos commits anteriores sob AGPLv3, a documentação técnica (docs/, MANUAL.md), identidade visual e ativos institucionais oficiais em source/assets/eisenhower/ estão prospectivamente reservados sob Copyright (C) 2025-2026 Fernando Nillsson Cidade — Todos os direitos reservados. Compilações comunitárias independentes devem compilar com -DEISENPO_COMMUNITY_BUILD=ON utilizando avisos comunitários neutros.
+- Pacote Comercial Oficial da Microsoft Store: Distribuído sob edição comercial paga e regido pelo EULA Oficial do autor (substituindo o SALT nos termos do ADA Seção 4.i), com prazo técnico de 12 meses, vedada revenda comercial não autorizada e preservados os direitos das bibliotecas LGPL.
+- A Microsoft NÃO presta suporte ao cliente e NÃO cobre este software sob a Política de Privacidade da Microsoft. Suporte voluntário do autor em regime de melhores esforços (best-effort) disponível exclusivamente via linceu_lighthouse@outlook.com e GitHub Issues.
+
+Escopo Auxiliar, CREA/CAU e Salvaguarda Legal ("AS IS"):
+Este aplicativo destina-se ao uso como ferramenta auxiliar de planejamento e estudo de cronogramas e BIM 4D. Cálculos CPM/DAG, folgas, calendários laborais e simulações 4D não substituem conferência humana independente nem a responsabilidade técnica de engenheiro ou arquiteto legalmente habilitado com emissão de ART (CREA — Leis brasileiras nº 5.194/1966 e nº 6.496/1977) ou RRT (CAU — Lei brasileira nº 12.378/2010). Fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS") nos termos do EULA Oficial, Lei brasileira nº 9.609/1998 e GNU AGPLv3 Seções 15-16, preservando integralmente o foro do domicílio do consumidor (CDC Art. 101, I) e os direitos legais irrenunciáveis no Brasil e na União Europeia (Diretivas 2019/770, 2011/83/UE e 2024/2853 Art. 15).

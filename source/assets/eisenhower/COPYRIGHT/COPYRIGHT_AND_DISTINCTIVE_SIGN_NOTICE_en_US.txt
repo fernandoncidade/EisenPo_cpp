@@ -1,0 +1,18 @@
+COPYRIGHT AND DISTINCTIVE SIGN IN USE NOTICE — EisenPo
+Version: 2026.12.1.0;
+Date: December 1, 2026.
+================================================================================
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+
+The EisenPo software and its original associated documentation — including C++ / Qt 6.12.0 source code, graphical interface, technical manuals, task and schedule algorithms (CPM / 4D BIM), icons, visual identity, and translation catalogs — are the original work and exclusive intellectual property of Fernando Nillsson Cidade. All third-party libraries and components (including Qt 6.12.0 under GNU LGPLv3, FFmpeg-n9.0.1 under LGPLv2.1+, SQLite in the Public Domain, and MinGW-w64 / Microsoft MSVC runtimes) belong to their respective authors and holders.
+
+DISTINCTIVE SIGN IN USE & UNFAIR COMPETITION PROTECTION:
+The name "EisenPo" and its associated icons constitute a distinctive sign in use created by Fernando Nillsson Cidade (without claiming a granted trademark registration before INPI), protected against misappropriation and unfair competition under Art. 195 of Brazilian Industrial Property Law No. 9.279/1996 (LPI) and under Section 7(e) of GNU AGPLv3. Tasks, study notes, linked files, agendas, local databases, and schedules created or imported by the user remain exclusively the user's property. Microsoft, Windows, and Microsoft Store are marks of the Microsoft group referenced purely descriptively; this software is neither affiliated with nor endorsed by Microsoft.
+
+DUAL-LICENSING CLARIFICATION AND CODE vs. DOCUMENTATION BOUNDARY:
+-------------------------------------------------------------------------
+1. Open-Source Codebase (GNU AGPLv3 / SPDX: AGPL-3.0-only): The public source code is available at https://github.com/fernandoncidade/EisenPo_cpp solely under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only). Anyone is free to inspect, compile, modify, and redistribute independent builds in strict compliance with GNU AGPLv3.
+2. Prospective Copyright Reservation of Documentation, Manuals & Visual Identity (Section 3.1 / AGPLv3 Section 2): Fully preserving the irrevocability of prior commits published under GNU AGPLv3 (AGPLv3 Section 2), technical manuals (docs/, MANUAL.md), visual identity, and official institutional compliance assets in source/assets/eisenhower/ are prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved. Third parties and independent forks are not authorized to reuse official Microsoft Store branding or institutional texts as official, and must compile with -DEISENPO_COMMUNITY_BUILD=ON using neutral community notices.
+3. Boundary for the Author's Official Paid Binary Package: The official binary package compiled, signed, and sold as a PAID release by the author on the Microsoft Store (https://apps.microsoft.com/detail/9MW96RN044TT) and official channels is governed by the Official EULA (superseding SALT under ADA Section 4.i) and is NOT authorized for third-party commercial resale or distinctive-sign hijacking, while fully preserving LGPL replacement/relinking rights (Qt 6.12.0 and FFmpeg-n9.0.1).
+4. Auxiliary Scope (CREA/CAU), Technical Validity Term & Consumer Safeguard: EisenPo is an auxiliary computational tool for personal productivity, study, task management, and schedule planning; CPM/4D BIM outputs do not replace a licensed engineer or architect (ART/CREA or RRT/CAU). It carries a 12-month technical validity term (Brazilian Law No. 9.609/1998, Arts. 7-8) and fully preserves the consumer's domicile venue (CDC Art. 101, I) and non-waivable statutory rights under Brazilian CDC and EU Directives 2019/770, 2011/83/EU, and 2024/2853 Art. 15.

@@ -1,0 +1,48 @@
+END USER LICENSE AGREEMENT (EULA) — EisenPo
+Version 2026.12.1.0, December 1, 2026.
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. All rights reserved.
+
+DUAL-LICENSING, SALT SUPERSESSION, AND MICROSOFT INDEPENDENCE NOTICE:
+1. This End User License Agreement (EULA) governs EXCLUSIVELY the precompiled, officially signed PAID binary package distributed by the author on the Microsoft Store (https://apps.microsoft.com/detail/9MW96RN044TT) and official author release channels. Pursuant to Section 4.i of the Microsoft Store App Developer Agreement (ADA), this EULA SUPERSEDES AND REPLACES the Microsoft Store Standard Application License Terms (SALT) in their entirety, while preserving minimum Microsoft Store policy requirements and non-waivable statutory consumer rights.
+2. The public source code of EisenPo (including the Eisenhower Matrix host and all native modules: Pomodoro, Feynman, Agenda, and Gantt & 4D BIM) is published on GitHub (https://github.com/fernandoncidade/EisenPo_cpp) solely under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only), granting rights to inspect, study, compile (MSVC or MinGW), modify, fork, and distribute independent builds strictly under AGPLv3.
+3. Prospective Reservation of Documentation and Identity Assets (Section 3.1 / AGPLv3 Sections 2 & 7(e)): While prior commits remain irrevocably licensed under GNU AGPLv3 (AGPLv3 Section 2), technical documentation (docs/, MANUAL.md), visual identity, and official institutional compliance assets in source/assets/eisenhower/ are prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved. Independent community builds or forks must remove official Store institutional assets and use neutral community notices (-DEISENPO_COMMUNITY_BUILD=ON), honoring distinctive sign protection for "EisenPo" under AGPLv3 Section 7(e) and Art. 195 of Brazilian Law No. 9.279/1996 (LPI).
+4. Microsoft does NOT provide customer support for this application and does NOT cover the Software under any Microsoft privacy statement.
+
+By purchasing, installing, or using the official paid commercial binary package of EisenPo (and via express first-run acceptance), you agree to this EULA. If you do not agree, do not install or use the official package and cleanly uninstall it via Windows Settings or the Start Menu (without prejudice to statutory withdrawal/refund rights).
+
+TERMS AND CONDITIONS:
+
+1. DEFINITIONS:
+   "Licensor": Fernando Nillsson Cidade, sole author and original copyright holder of the project.
+   "Software": The paid commercial EisenPo application compiled for Windows x64 (Qt 6.12.0), including its five natively integrated modules (Eisenhower Matrix, Pomodoro, Feynman, Agenda, and Gantt & 4D BIM), assets, and official documentation.
+   "Licensee" or "you": Individual or legal entity obtaining the official paid commercial binary package via the Microsoft Store or Licensor's official channel.
+
+2. LICENSE GRANT, TECHNICAL VALIDITY TERM & CLEAN UNINSTALLATION:
+   Licensor grants a non-exclusive, non-transferable, non-sublicensable license to install and operate the official package on compatible Windows devices as an auxiliary computational aid for personal productivity, study, task management, and schedule planning (and not a definitive sole certified instrument for binding engineering or contractual works), subject to your Microsoft Store purchase or any separate written B2B agreement.
+   Technical Validity Term (Brazilian Law No. 9.609/1998, Arts. 7-8): Version 2026.12.1.0 carries a technical validity term of twelve (12) months from its publication date (December 1, 2026), during which Licensor provides complementary voluntary/best-effort technical assistance for reproducible defect triage via official channels (linceu_lighthouse@outlook.com and GitHub Issues), without prejudice to mandatory statutory warranty periods.
+   Clean Uninstallation: Users hold the guaranteed right to cleanly uninstall the Software anytime via Windows Settings -> Apps -> Installed Apps (or Start Menu -> Uninstall) without leaving background services, resident agents, or residual kernel drivers behind.
+
+3. RESTRICTIONS ON THE OFFICIAL BINARY PACKAGE & LGPL RESERVATION (INCLUDING MSIX):
+   Strictly with respect to the author's signed official paid commercial binary package, you may not:
+   a) Commercially resell, rent, sublicense, or redistribute the author's precompiled official binary package without prior written consent;
+   b) Remove or tamper with copyright notices, third-party attributions, or project distinctive signs ("EisenPo");
+   c) Use the Software for unlawful purposes.
+   OPEN-SOURCE RIGHTS RESERVATION (LGPLv3 / LGPLv2.1+ / AGPL-3.0-only): Nothing in this EULA (expressly superseding SALT under ADA Section 4.i) restricts rights granted by third-party open-source licenses or GNU AGPLv3 over public source code. For LGPL-covered components (Qt 6.12.0 under LGPLv3 and FFmpeg-n9.0.1 under LGPLv2.1+), recipients remain free to replace or relink compatible shared libraries and reverse engineer strictly to debug modifications to those LGPL libraries. For integrity-enforced Store MSIX packages (uap10:PackageIntegrity Enforcement="on"), recipients may unpack or copy application binaries to an ordinary local directory outside the MSIX container (or build from the public AGPL-3.0-only repository) to replace Qt 6.12.0 and FFmpeg-n9.0.1 DLLs directly, as detailed in LICENSES/OPEN_SOURCE_SOURCE_OFFER_en_US.txt.
+
+4. INTELLECTUAL PROPERTY & USER CONTENT:
+   The official commercial package is licensed on a paid basis, not sold in copyright ownership (Brazilian Laws No. 9.609/1998 and No. 9.610/1998). Tasks, study notes, linked files, agendas, local databases, and schedules created or imported by you remain exclusively your property.
+
+5. PRIVACY, LOCAL SOVEREIGNTY & ERGONOMICS:
+   100% offline local operation. All tasks (tarefas.json), acceptance records (eula_acceptance.json), UI settings (layout.json, language.json, fonts), Feynman labels (feynman_rotulos_config.json), Agenda SQLite database (listas.db and agendas/*.json), Gantt SQLite database (eisenpo_gantt.db), and diagnostic logs (logs/file_eisenpo_*.log) stay strictly on disk inside %LOCALAPPDATA%\EisenPo on the user's device.
+   The Software provides built-in cognitive ergonomics and accessibility features (high-contrast Light/Dark themes, keyboard shortcuts, and low-friction interface). Review PRIVACY_POLICY for full LGPD, GDPR, and Microsoft Store Error Reporting Data / App Analytics disclosures under ADA Section 9.b.
+
+6. AUXILIARY SCOPE, GANTT / 4D BIM PLANNING (CREA / CAU) & WARRANTY DISCLAIMER:
+   AUXILIARY SCOPE AND GANTT / 4D BIM PLANNING: EisenPo is a paid auxiliary computational tool for personal productivity, study, and schedule planning distributed on the Microsoft Store. Critical Path Method (CPM/DAG) calculations, free/total float, working calendars, holidays, and 4D BIM simulations may contain inaccuracies arising from user inputs or algorithmic limitations, and DO NOT replace independent human verification or the technical responsibility of a legally licensed engineer or architect (including ART under CREA — Brazilian Laws No. 5.194/1966 & 6.496/1977 — or RRT under CAU — Brazilian Law No. 12.378/2010, or equivalent professional licensing in your jurisdiction).
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW (INCLUDING BRAZILIAN LAW NO. 9.609/1998, GNU AGPLv3 SECTIONS 15-16, AND UCC SECTIONS 2-316 AND 2-719), AND FULLY PRESERVING ALL NON-WAIVABLE STATUTORY CONSUMER WARRANTIES, THE SOFTWARE IS PROVIDED "AS IS" AND "WITH ALL FAULTS", WITHOUT IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE. LICENSOR IS NOT LIABLE FOR UNLAWFUL OR NEGLIGENT USE, FAILURE TO MAINTAIN REGULAR BACKUPS OF %LOCALAPPDATA%\EisenPo, FAILURE TO INDEPENDENTLY VERIFY CPM/SCHEDULE OUTPUTS, OR THIRD-PARTY MODIFICATIONS, FORKS, AND BUILDS DERIVED FROM THE PUBLIC AGPLv3 SOURCE CODE.
+
+7. LIMITATION OF LIABILITY, JURISDICTION & MANDATORY CONSUMER SAFEGUARD (BR / EU / US):
+   TECHNICAL TERM, LGPLv3, VENUE & SAFEGUARD: 12-month technical validity term (Law No. 9.609/1998, Arts. 7-8). This EULA supersedes Microsoft SALT (ADA Section 4.i) and fully preserves GNU LGPLv3 and LGPLv2.1+ rights over Qt 6.12.0 and FFmpeg-n9.0.1.
+   In parity B2B commercial contracts (Brazilian Civil Code Art. 421-A), indirect or consequential damages and lost profits are excluded, aggregate liability is capped at the license fee actually paid to Licensor for the Software, and venue is set in São José dos Pinhais/PR, Brazil.
+   MANDATORY CONSUMER PROTECTION SAFEGUARD: In consumer transactions, the courts of the consumer's domicile prevail (CDC Art. 101, I; CPC Art. 63, §3; EU Brussels I-bis Regulation Arts. 17-19), and all non-waivable statutory rights remain fully preserved in Brazil — including the 90-day statutory warranty (CDC Art. 26, II), 7-day withdrawal right (CDC Art. 49), and prohibition of abusive liability waivers (CDC Arts. 14, 18, 20, 24, 25, and 51, I) — and abroad — including EU Directive 2019/770 (2-year conformity & updates), EU Directive 2011/83/EU (14-day withdrawal), and EU Directive 2024/2853 Art. 15 (non-excludable strict liability for defective software).
+   Support and official contact: linceu_lighthouse@outlook.com | https://github.com/fernandoncidade/EisenPo_cpp.

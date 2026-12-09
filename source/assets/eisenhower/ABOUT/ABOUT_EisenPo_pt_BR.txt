@@ -1,0 +1,32 @@
+Projeto: EisenPo;
+Produto: Matriz de Eisenhower;
+Versão: 2026.12.1.0;
+Data: 1 de dezembro de 2026;
+Autor: Fernando Nillsson Cidade;
+E-mail: linceu_lighthouse@outlook.com;
+Repositório Oficial (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Edição Oficial Paga): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Descrição:
+Núcleo host do EisenPo responsável pela Matriz de Eisenhower (Importante × Urgente), persistência atômica unificada (UnifiedTaskStore em tarefas.json), calendários integrados, busca global, filtros avançados, recorrências em lote, lembretes locais, importação/exportação (JSON, CSV, XLSX, PDF, ICS) e orquestração nativa dos módulos Pomodoro, Feynman, Agenda e Gantt & BIM 4D.
+
+Principais funcionalidades:
+- Quatro quadrantes estratégicos com listas separadas para tarefas Pendentes, Em Progresso e Concluídas.
+- Cinco disposições de trabalho (Abas Horizontal/Vertical, Quadrantes, Matriz 2×2 e barra lateral unificada PoCa 2×K).
+- Painel Nova Tarefa em 3 linhas com Duração em dias e editor responsivo de modo duplo EditTaskDialog com banda de histerese anti-tremulação.
+- Vínculo seguro de arquivos locais por diálogo ou arrastar e soltar (abertos somente mediante clique explícito do usuário).
+- Suíte de produtividade: Busca Global (Ctrl+Shift+G), Hoje/Próximos 7 Dias (Ctrl+Shift+H), Filtros (Ctrl+Alt+F), Recorrências, Lembretes Locais e Revisões Espaçadas.
+
+Arquitetura Nativa e Soberania de Dados (100% Local-First e Offline):
+- Todos os módulos (Eisenhower, Pomodoro, Feynman, Agenda e Gantt & BIM 4D) são compilados nativamente em um único executável Windows x64 (C++ / Qt 6.12.0), sem DLLs de plugins externas e sem envio de telemetria.
+- Os registros de tarefas e preferências de interface do núcleo host residem exclusivamente em %LOCALAPPDATA%\EisenPo (tarefas.json, layout.json, language.json, recorrencias_*.json, lembretes_locais_config.json, *_font_config.json e logs/file_eisenpo_*.log), com migração automática transparente das pastas legadas EisenhowerOrganizer.
+- Desinstalação limpa garantida pelas Configurações do Windows ou Menu Iniciar, sem deixar serviços residentes em segundo plano.
+
+Duplo Licenciamento Transparente e Independência da Microsoft:
+- Código-Fonte Público (GitHub): Licenciado exclusivamente sob GNU Affero General Public License v3 (GNU AGPLv3, identificador SPDX AGPL-3.0-only — arquivo LICENSE na raiz). Qualquer pessoa ou organização pode inspecionar, modificar, compilar (MSVC 14.52 ou MinGW-w64 15.1.0) e redistribuir obras derivadas nos termos da GNU AGPLv3.
+- Reserva Documental Prospectiva (Seção 3.1 / AGPLv3 Seções 2 e 7(e)): Preservada integralmente a irrevogabilidade dos commits anteriores sob AGPLv3, a documentação técnica (docs/, MANUAL.md), identidade visual e ativos institucionais oficiais em source/assets/eisenhower/ estão prospectivamente reservados sob Copyright (C) 2025-2026 Fernando Nillsson Cidade — Todos os direitos reservados. Compilações comunitárias independentes devem compilar com -DEISENPO_COMMUNITY_BUILD=ON utilizando avisos comunitários neutros.
+- Pacote Comercial Oficial da Microsoft Store: Distribuído sob edição comercial paga e regido pelo EULA Oficial do autor (substituindo o SALT nos termos do ADA Seção 4.i), com prazo de validade técnica de 12 meses, vedada revenda comercial não autorizada e preservados os direitos das bibliotecas LGPL.
+- A Microsoft NÃO presta suporte ao cliente e NÃO cobre este software sob a Política de Privacidade da Microsoft. Suporte voluntário do autor em regime de melhores esforços (best-effort) disponível exclusivamente via linceu_lighthouse@outlook.com e GitHub Issues.
+
+Escopo Auxiliar e Salvaguarda Legal ("AS IS"):
+Este aplicativo destina-se ao uso como ferramenta auxiliar de priorização estratégica e organização de tarefas. Por poder conter limitações ou falhas humanas no código-fonte e nos algoritmos, resultados críticos devem sempre ser conferidos de forma independente. Fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS") nos termos do EULA Oficial, Lei brasileira nº 9.609/1998 e GNU AGPLv3 Seções 15-16, preservando integralmente o foro do domicílio do consumidor (CDC Art. 101, I) e os direitos legais irrenunciáveis no Brasil e na União Europeia (Diretivas 2019/770, 2011/83/UE e 2024/2853 Art. 15).

@@ -1,0 +1,33 @@
+Project: EisenPo;
+Version: 2026.12.1.0;
+Date: December 1, 2026;
+Author: Fernando Nillsson Cidade;
+Email: linceu_lighthouse@outlook.com;
+Official Repository (GNU AGPLv3): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Official Paid Release): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Description:
+EisenPo is a native Windows desktop application built with modern C++ and Qt 6.12.0 for strategic task organization using the Eisenhower Matrix (Important × Urgent), natively integrating Pomodoro productivity, Feynman active learning, Agenda (Activity Registration), and Gantt & 4D BIM scheduling directly inside the same executable.
+
+Key features:
+- Four-quadrant Eisenhower Matrix (Pending, In Progress, Completed), Tabbed/Quadrants/2×2 and PoCa (2×K) layouts.
+- Ergonomic 3-row New Task bar with Duration in days, responsive EditTaskDialog, and monthly/annual calendars.
+- Pomodoro Module: configurable focus/break timers, per-task cycle targets (1–999), Cycle Target Warning, and lazy-loaded .wav audio alarms.
+- Feynman Module: 5-step active study workflow with customizable step labels and local study file attachments.
+- Agenda Module: academic/professional assessment activity logging and hierarchical schedules stored in local SQLite (listas.db).
+- Gantt & 4D BIM Module: WBS/EAP tree, analytical DAG Critical Path Method (CPM), WorkCalendar, 18-country Holidays (Meeus/Jones/Butcher), Baselines, Ghost Line, 4D simulation (eisenpo_gantt.db), and CSV exchange.
+- Local import/export (JSON, CSV, XLSX, PDF, ICS) and instant runtime English/Portuguese switching.
+
+Native Architecture & Data Sovereignty (100% Local-First & Offline):
+- All modules (Eisenhower, Pomodoro, Feynman, Agenda, and Gantt & 4D BIM) are compiled natively into a single Windows x64 executable (C++ / Qt 6.12.0), with zero external plugin DLLs and zero telemetry.
+- All tasks (tarefas.json), UI settings (layout.json, language.json, fonts), Feynman labels (feynman_rotulos_config.json), Agenda SQLite database (listas.db and agendas/*.json), Gantt SQLite database (eisenpo_gantt.db), and diagnostic logs (logs/file_eisenpo_*.log) stay strictly on disk inside %LOCALAPPDATA%\EisenPo on the user's device.
+- Clean uninstallation guaranteed via Windows Settings or the Start Menu without leaving background services running.
+
+Transparent Dual Licensing & Independence from Microsoft:
+- Public Source Code (GitHub): Licensed solely under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only — verbatim copy in LICENSES/GNU AFFERO GENERAL PUBLIC LICENSE Version3.txt). Anyone is free to inspect, modify, compile (MSVC 14.52 or MinGW-w64 15.1.0), and redistribute derivative works under GNU AGPLv3.
+- Prospective Documentation Reservation (Section 3.1 / AGPLv3 Sections 2 & 7(e)): Fully preserving the irrevocability of prior commits under AGPLv3, technical documentation (docs/, MANUAL.md), visual identity, and official institutional compliance assets in source/assets/eisenhower/ are prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved. Independent community builds must compile with -DEISENPO_COMMUNITY_BUILD=ON using neutral community notices.
+- Official Paid Microsoft Store Package: Distributed as a commercial paid edition and governed by the author's Official EULA (which expressly supersedes SALT under ADA Section 4.i), with a 12-month technical validity term (Brazilian Law No. 9.609/1998, Arts. 7-8), prohibiting unauthorized commercial resale while preserving LGPL library rights.
+- Microsoft does NOT provide customer support and does NOT cover this software under Microsoft's Privacy Statement. Voluntary best-effort author support is available exclusively via linceu_lighthouse@outlook.com and GitHub Issues.
+
+Auxiliary Scope, CREA/CAU & Statutory Safeguard ("AS IS"):
+This application is intended as an auxiliary computational tool for personal productivity, active learning, task organization, and schedule planning. CPM/4D BIM outputs, floats, and work calendars do not replace independent review nor the technical responsibility of a licensed engineer or architect (ART/CREA or RRT/CAU). Supplied "AS IS" under the Official EULA, Brazilian Law No. 9.609/1998, and GNU AGPLv3 Sections 15-16, fully preserving the consumer's domicile venue (CDC Art. 101, I) and non-waivable statutory consumer rights in Brazil (CDC) and the European Union (Directives 2019/770, 2011/83/EU, and 2024/2853 Art. 15).

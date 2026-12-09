@@ -1,0 +1,34 @@
+COMMERCIAL LICENSING CLARIFICATION (CLC) & DUAL-LICENSING SUMMARY — EisenPo
+Version: 2026.12.1.0;
+Date: December 1, 2026.
+
+Author and Developer: Fernando Nillsson Cidade (Individual Developer / Natural Person);
+Support and Contact Email: linceu_lighthouse@outlook.com;
+Official Repository (GNU AGPLv3 / SPDX: AGPL-3.0-only): https://github.com/fernandoncidade/EisenPo_cpp;
+Microsoft Store (Official Paid Release): https://apps.microsoft.com/detail/9MW96RN044TT.
+
+Terminology Clarification: This document ("Commercial Licensing Clarification") is strictly an informative summary explaining the project's dual-licensing architecture; it neither replaces the Official EULA nor acts as a standalone liability-limitation contract.
+
+--------------------------------------------------------------------------------
+
+1. OPEN-SOURCE CODEBASE AND TRANSPARENCY (GNU AGPLv3 / AGPL-3.0-only):
+The public source code of EisenPo and its natively integrated modules (Eisenhower Matrix, Pomodoro, Feynman, Agenda, and Gantt & 4D BIM) is published on GitHub solely under the GNU Affero General Public License v3 (GNU AGPLv3, SPDX identifier AGPL-3.0-only). Any individual or organization is free to inspect, compile, modify, extend, and distribute independent builds in strict compliance with GNU AGPLv3 (and Qt 6.12.0 LGPLv3 / FFmpeg-n9.0.1 LGPLv2.1+ / SQLite attributions).
+
+2. PROSPECTIVE RESERVATION OF DOCUMENTATION, VISUAL IDENTITY & OFFICIAL ASSETS:
+While prior public repository commits remain irrevocably governed by GNU AGPLv3 (AGPLv3 Section 2), technical documentation (docs/, MANUAL.md), visual identity, and official institutional compliance assets in source/assets/eisenhower/ are prospectively reserved under Copyright (C) 2025-2026 Fernando Nillsson Cidade — All Rights Reserved. Independent third-party forks and community builds must remove official Microsoft Store assets and compile with -DEISENPO_COMMUNITY_BUILD=ON (neutral community notices), honoring distinctive sign protection for "EisenPo" under AGPLv3 Section 7(e) and Art. 195 of Brazilian Law No. 9.279/1996 (LPI).
+
+3. OFFICIAL PAID MICROSOFT STORE PACKAGE, SALT SUPERSESSION & CLEAN UNINSTALLATION:
+The precompiled and signed official binary package is distributed as a PAID product on the Microsoft Store (https://apps.microsoft.com/detail/9MW96RN044TT) and governed by the author's Official EULA — which expressly supersedes the Microsoft Store Standard Application License Terms (SALT) pursuant to Section 4.i of the Microsoft Store App Developer Agreement (ADA). The package supports clean uninstallation through Windows Settings or the Start Menu with zero residual background services. Third parties are not authorized to commercially resell, sublicense, or misappropriate the author's official signed binary package.
+
+4. SUPPORT POLICY, TECHNICAL VALIDITY TERM & MICROSOFT INDEPENDENCE:
+a) Microsoft does NOT provide technical support or customer service for EisenPo, and Microsoft's Privacy Statement does not cover this application (solely EisenPo's own Privacy Policy applies);
+b) Version 2026.12.1.0 includes a 12-month technical validity term (Brazilian Law No. 9.609/1998, Arts. 7-8), with complementary developer assistance via linceu_lighthouse@outlook.com and GitHub Issues/Discussions;
+c) Unless governed by a separate written B2B commercial agreement, support is provided on a voluntary best-effort basis, fully preserving mandatory statutory consumer warranties.
+
+5. AUXILIARY SCOPE, GANTT / 4D BIM (CREA / CAU) & CONSUMER SAFEGUARD:
+EisenPo is intended as an auxiliary computational aid for personal productivity, study, task management, and schedule planning. Critical Path Method (CPM/DAG) outputs, float values, work calendars, and 4D simulations do not replace independent review nor the technical responsibility of a licensed engineer or architect (ART/CREA or RRT/CAU).
+Parity B2B agreements (Brazilian Civil Code Art. 421-A) follow the Official EULA; in consumer transactions, the consumer's domicile venue prevails (CDC Art. 101, I; EU Brussels I-bis Regulation Arts. 17-19) and all non-waivable statutory rights remain protected in Brazil (CDC Arts. 14, 18, 24, 25, 26 II, 46, 49, 51) and the EU (Directives 2019/770, 2011/83/EU, and 2024/2853 Art. 15).
+
+6. CUSTOM COMMERCIAL LICENSING & LGPL RESERVATION:
+Organizations seeking tailored B2B commercial agreements or alternative licensing outside GNU AGPLv3 copyleft should contact the author directly at linceu_lighthouse@outlook.com.
+Open-source reservation: Nothing in this document or the Official EULA restricts LGPL rights (replacing or relinking compatible Qt 6.12.0 and FFmpeg-n9.0.1 shared DLLs — including after unpacking outside integrity-enforced MSIX containers — and debugging modifications to those libraries).
